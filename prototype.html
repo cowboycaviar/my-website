@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cross‑Platform Desktop Application Documentation</title>
+
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f4f4;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background: #163A63;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 36px;
+        letter-spacing: 1px;
+    }
+
+    .back-button {
+        display: block;
+        width: 180px;
+        margin: 25px auto 10px auto;
+        padding: 10px 15px;
+        background: #3B6FA8;
+        color: white;
+        text-align: center;
+        text-decoration: none;
+        font-size: 18px;
+        border-radius: 6px;
+        font-weight: bold;
+    }
+
+    .back-button:hover {
+        background: #345f8f;
+    }
+
+    /* Stylish GitHub Button */
+    .github-button {
+        display: inline-block;
+        margin: 40px auto 50px auto;
+        padding: 10px 20px;
+
+        background: linear-gradient(135deg, #2D7FF9, #1E5AD6);
+        box-shadow: 0px 4px 12px rgba(30, 90, 214, 0.45);
+
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 10px;
+
+        transition: all 0.25s ease-in-out;
+        text-align: center;
+    }
+
+    .github-button:hover {
+        background: linear-gradient(135deg, #3C8CFF, #2A6CE0);
+        transform: translateY(-4px);
+        box-shadow: 0px 6px 16px rgba(30, 90, 214, 0.55);
+    }
+
+    /* SUMMARY BLOCK — MATCHES ARM PROJECT STYLE */
+    .summary-block {
+        background: #e8f2fb; 
+        color: black;
+        padding: 25px;
+        border-radius: 10px;
+        max-width: 900px;
+        margin: 0 auto 50px auto;
+        box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+        border: 1px solid rgba(59, 111, 168, 0.35);
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .summary-block h3 {
+        margin-top: 0;
+        font-size: 26px;
+        text-align: center;
+        margin-bottom: 12px;
+        padding-bottom: 4px;
+        position: relative;
+        border-bottom: none;
+    }
+
+    .summary-block h3.project-summary::after {
+        content: "";
+        display: block;
+        width: 140px;
+        height: 2px;
+        background: rgba(0,0,0,0.25);
+        margin: 3px auto 0 auto;
+        border-radius: 2px;
+    }
+
+    .summary-block h3.technologies::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 2px;
+        background: rgba(0,0,0,0.25);
+        margin: 3px auto 0 auto;
+        border-radius: 2px;
+    }
+
+    /* SECTION — MOVED UP EVEN MORE */
+    section {
+        max-width: 900px;
+        margin: auto;
+        padding: 0px 20px;
+        margin-top: -25px;   /* <<< moves Demo Video section upward */
+    }
+
+    /* DEMO VIDEO TITLE — SHORTER UNDERLINE */
+    h2 {
+        margin-bottom: 20px;
+        color: #1f2937;
+        font-size: 28px;
+        text-align: center;
+        padding-bottom: 10px;
+        position: relative;
+        border-bottom: none;
+    }
+
+    h2::after {
+        content: "";
+        display: block;
+        width: 300px;
+        height: 3px;
+        background: #ddd;
+        margin: 12px auto 0 auto;
+        border-radius: 2px;
+    }
+
+    /* Demo Video Block — NARROWER */
+    .video-block {
+        background: #163A63;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 3px 10px rgba(0,0,0,.15);
+        margin-bottom: 30px;
+        text-align: center;
+        color: white;
+
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .video-container {
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    /* MOVE TEXT UNDER VIDEO UP */
+    .video-block p {
+        font-size: 14px;
+        margin-top: 2px;
+    }
+
+    footer {
+        background: #1f2937;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Cross‑Platform Desktop Application</h1>
+    <p>Project Documentation</p>
+</header>
+
+<a class="back-button" href="index.html">← Back to Portfolio</a>
+
+<div style="text-align:center;">
+    <a class="github-button" href="https://github.com/aayush-is-our-team-leader/Wordly" target="_blank">
+        GitHub Repository
+    </a>
+</div>
+
+<div class="summary-block">
+    <h3 class="project-summary">Project Summary</h3>
+    <p>
+    
+        A collaborative desktop application built by an Agile team for Windows, macOS, and Linux. 
+        We met in person to plan features, review progress, and coordinate development. Our team 
+        used Git, GitHub, and AI‑assisted tools to support iterative development and continuous 
+        integration. I maintained the Windows build, using terminal‑based workflows including 
+        Git pulls and Ant builds to produce the Windows executable and application icon.
+        
+    </p>
+
+    <h3 class="technologies">Technologies</h3>
+    <p style="text-align:center;">
+        Git • GitHub • Agile Workflow • Cross‑Platform Build Systems • Windows Packaging • 
+        macOS/Linux Compatibility • AI‑Assisted Development Tools
+    </p>
+</div>
+
+<section>
+
+    <h2>Demo Video</h2>
+
+    <div class="video-block">
+        <div class="video-container">
+            <video width="100%" controls>
+                <source src="videos/cross_platform_demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <p><strong>Video recorded on Jorge's computer, showing the application running on Windows.</strong></p>
+    </div>
+
+</section>
+
+<a class="back-button" href="index.html">← Back to Portfolio</a>
+
+<footer>
+    <p>© 2026 Jorge D.P. — Cross‑Platform Desktop Application Documentation</p>
+</footer>
+
+</body>
+</html>
+
